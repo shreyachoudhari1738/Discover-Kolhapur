@@ -1,0 +1,664 @@
+body
+{
+    margin:0;
+    padding:0px;
+    background-color:#F7F0E5;
+}
+.navbar
+{
+    background-color:#641E32;
+    display: flex;
+    flex-direction:row;
+    justify-content: space-between;
+    align-items: center;
+    padding:15px 30px;
+
+}
+.navbar h1
+{
+   color: azure;
+}
+nav
+{
+   display: flex; 
+   flex-direction:row;
+   gap:20px;
+
+}
+nav a
+{
+    color: #F7F0E5;
+    text-decoration: none;
+
+}
+nav a:hover
+{
+    color: red;
+}
+.header
+{
+    text-align: center;
+    color: blue;
+}
+.header p
+{
+    color: brown;
+}
+header h2{
+    text-align: center;
+    font-style: italic;
+}
+.about
+{
+    background-color: #E6C5F0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height:300px;
+    width: 900px;
+    margin:30px auto;
+    padding:15px;
+    border-radius:10px;
+    color: #30252B;
+}
+.about h2
+{
+    color:#641E32;
+}
+.why-explore
+{
+    
+    background-color:#A77A8A;
+    margin:20px auto;
+    padding:20px;
+    width: 900px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color:white;
+    border-radius: 8px;
+}
+.why-explore h2
+{
+    color: #641E32;
+}
+
+.explore-card
+{
+    background-color: #D9B88F;
+    text-align: center;
+    margin: 20px;
+    padding: 10px;
+    border-radius:8px;
+    gap:10px;
+    color:whitesmoke;
+    width:500px;
+}
+.explore-card h3
+{
+    color:purple;
+}
+.explore-card p
+{
+    color: rgb(216, 16, 93);
+}
+
+/* Footer */
+footer {
+    background-color: #641E32;
+    color: #F7F0E5;
+    padding: 40px 8% 15px;
+    text-align: center;
+}
+
+/* Footer Container */
+.footer-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-bottom: 25px;
+}
+
+/* Footer About */
+.footer-about {
+    max-width: 450px;
+}
+
+.footer-about h3 {
+    color: #D9B88F;
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.footer-about p {
+    color: #F7F0E5;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* Footer Bottom */
+.footer-bottom {
+    border-top: 1px solid #A77A8A;
+    padding-top: 15px;
+    margin-top: 15px;
+}
+
+.footer-bottom p {
+    font-size: 13px;
+    line-height: 1.6;
+    margin: 5px 0;
+    color: #F7F0E5;
+}
+
+
+/* General Styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f3effa;
+    margin: 0;
+    padding: 30px 20px;
+}
+
+/* Section Cards */
+.historical,
+.Geography,
+.culture,
+.tourism,
+.economy,
+.food,
+.information {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    background-color: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(60, 35, 90, 0.12);
+    transition: 0.3s ease;
+}
+
+
+/* Hover Effect */
+.historical:hover,
+.Geography:hover,
+.culture:hover,
+.tourism:hover,
+.economy:hover,
+.food:hover,
+.information:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(60, 35, 90, 0.2);
+}
+
+/* Headings */
+.historical h2,
+.Geography h2,
+.culture h2,
+.tourism h2,
+.economy h2,
+.food h2,
+.information h2 {
+    color: #56358c;
+    font-size: 26px;
+    text-align: center;
+    margin: 10px 0;
+}
+
+/* Images */
+.historical img,
+.Geography img,
+.culture img,
+.tourism img,
+.economy img,
+.food img,
+.information img {
+    width: 100%;
+    max-width: 650px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+/* Paragraphs */
+.historical p,
+.Geography p,
+.culture p,
+.tourism p,
+.economy p,
+.food p,
+.information p {
+    color: #555555;
+    font-size: 16px;
+    line-height: 1.7;
+    text-align: center;
+    max-width: 750px;
+}
+
+/* PDF Links */
+.historical a,
+.Geography a,
+.culture a,
+.tourism a,
+.economy a,
+.food a,
+.information a {
+    display: inline-block;
+    background-color: #6845a5;
+    color: white;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+/* Link Hover */
+.historical a:hover,
+.Geography a:hover,
+.culture a:hover,
+.tourism a:hover,
+.economy a:hover,
+.food a:hover,
+.information a:hover {
+    background-color: #43246f;
+}
+@media (max-width: 600px) {
+    .historical,
+    .Geography,
+    .culture,
+    .tourism,
+    .economy,
+    .food,
+    .information {
+        width: 90%;
+        box-sizing: border-box;
+        padding: 18px;
+    }
+
+    .historical img,
+    .Geography img,
+    .culture img,
+    .tourism img,
+    .economy img,
+    .food img,
+    .information img {
+        width: 100%;
+        height: 200px;
+    }
+}
+
+ 
+
+
+/* General Styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f3effa;
+    margin: 0;
+    padding: 30px 20px;
+}
+
+/* Main Container */
+.contact-container {
+    max-width: 900px;
+    margin: 20px auto;
+    text-align: center;
+}
+
+/* Main Heading */
+.contact-container h1 {
+    color: #56358c;
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+/* Introduction */
+.intro {
+    color: #666;
+    font-size: 17px;
+    margin-bottom: 30px;
+}
+
+/* Contact Box */
+.contact-box {
+    max-width: 600px;
+    margin: auto;
+    background-color: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+/* Form Heading */
+.contact-box h2 {
+    color: #56358c;
+    margin-bottom: 25px;
+}
+
+/* Form Labels */
+form {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+}
+
+label {
+    color: #444;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+/* Input Fields */
+input,
+textarea {
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    font-size: 15px;
+    outline: none;
+    font-family: Arial, sans-serif;
+}
+
+/* Focus Effect */
+input:focus,
+textarea:focus {
+    border-color: #6845a5;
+    box-shadow: 0 0 5px rgba(104,69,165,0.3);
+}
+
+/* Button */
+button {
+    background-color: #6845a5;
+    color: white;
+    padding: 13px;
+    border: none;
+    border-radius: 7px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+button:hover {
+    background-color: #43246f;
+}
+
+/* Contact Information */
+.contact-info {
+    margin-top: 30px;
+    padding: 25px;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.contact-info h2 {
+    color: #56358c;
+}
+
+.contact-info p {
+    color: #555;
+    line-height: 1.7;
+}
+
+/* Mobile Responsive */
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+/* Tablets */
+@media (max-width: 992px) {
+
+    .about,
+    .why-explore {
+        width: 85%;
+        box-sizing: border-box;
+    }
+
+    .explore-card {
+        width: 80%;
+        box-sizing: border-box;
+    }
+
+    .contact-container {
+        width: 90%;
+        box-sizing: border-box;
+    }
+}
+
+/* Mobile Devices */
+@media (max-width: 600px) {
+
+    body {
+        padding: 0;
+    }
+
+    /* Navbar */
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px;
+    }
+
+    .navbar h1 {
+        font-size: 23px;
+        text-align: center;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    nav a {
+        font-size: 14px;
+    }
+
+    /* Header */
+    .header h1 {
+        font-size: 26px;
+    }
+
+    .header p {
+        font-size: 14px;
+        padding: 0 10px;
+    }
+
+    /* About Section */
+    .about {
+        width: 90%;
+        min-height: auto;
+        box-sizing: border-box;
+        padding: 20px;
+        margin: 20px auto;
+    }
+
+    /* Why Explore */
+    .why-explore {
+        width: 90%;
+        box-sizing: border-box;
+        padding: 15px;
+    }
+
+    /* Explore Card */
+    .explore-card {
+        width: 100%;
+        box-sizing: border-box;
+        margin: 10px 0;
+    }
+
+    /* Contact Page */
+    .contact-container {
+        width: 95%;
+        padding: 10px;
+        box-sizing: border-box;
+    }
+
+    .contact-box {
+        width: 100%;
+        box-sizing: border-box;
+        padding: 20px;
+    }
+
+    .contact-info {
+        padding: 18px;
+    }
+
+    /* Footer */
+    footer {
+        padding: 25px 15px 10px;
+    }
+
+    .footer-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer-about {
+        width: 100%;
+    }
+}
+
+/* Small Mobile Devices */
+@media (max-width: 400px) {
+
+    .navbar h1 {
+        font-size: 20px;
+    }
+
+    nav {
+        gap: 10px;
+    }
+
+    nav a {
+        font-size: 13px;
+    }
+
+    .about h2,
+    .why-explore h2 {
+        font-size: 21px;
+    }
+
+    .explore-card h3 {
+        font-size: 18px;
+    }
+
+    .contact-container h1 {
+        font-size: 25px;
+    }
+}
+/* Contact Page Responsive Design */
+
+/* Tablets */
+@media (max-width: 768px) {
+
+    .contact-container {
+        width: 90%;
+        margin: 25px auto;
+        padding: 10px;
+    }
+
+    .contact-container h1 {
+        font-size: 30px;
+    }
+
+    .contact-box {
+        width: 90%;
+        padding: 25px;
+        box-sizing: border-box;
+    }
+
+    .contact-info {
+        width: 90%;
+        box-sizing: border-box;
+    }
+}
+
+/* Mobile Devices */
+@media (max-width: 600px) {
+
+    body {
+        padding: 10px;
+    }
+
+    .contact-container {
+        width: 100%;
+        margin: 15px auto;
+        padding: 5px;
+        box-sizing: border-box;
+    }
+
+    .contact-container h1 {
+        font-size: 26px;
+    }
+
+    .intro {
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+    .contact-box {
+        width: 100%;
+        padding: 18px;
+        box-sizing: border-box;
+    }
+
+    .contact-box h2 {
+        font-size: 21px;
+    }
+
+    .contact-box label {
+        font-size: 14px;
+    }
+
+    .contact-box input,
+    .contact-box textarea {
+        width: 100%;
+        box-sizing: border-box;
+        font-size: 14px;
+    }
+
+    .contact-box button {
+        width: 100%;
+        padding: 12px;
+    }
+
+    .contact-info {
+        width: 100%;
+        padding: 18px;
+        box-sizing: border-box;
+    }
+
+    .contact-info h2 {
+        font-size: 21px;
+    }
+
+    .contact-info p {
+        font-size: 14px;
+        overflow-wrap: anywhere;
+    }
+}
+
+/* Small Mobile Screens */
+@media (max-width: 350px) {
+
+    .contact-container h1 {
+        font-size: 23px;
+    }
+
+    .contact-box {
+        padding: 14px;
+    }
+
+    .contact-info {
+        padding: 14px;
+    }
+}
